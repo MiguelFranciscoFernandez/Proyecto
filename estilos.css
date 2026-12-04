@@ -1,0 +1,458 @@
+/* ==========================================================
+   Estudio Sonido - Hoja de estilos principal
+   Se reutiliza en todas las páginas del sitio.
+   ========================================================== */
+
+/* ---------- 1. Variables: paleta de colores ---------- */
+:root {
+  --azul-noche: #10243a;
+  --azul-medio: #1d4268;
+  --ambar: #e8a33d;
+  --ambar-oscuro: #c9851a;
+  --rojo-pico: #d64545;
+  --verde-ok: #2e9e6b;
+  --fondo: #eef2f6;
+  --blanco: #ffffff;
+  --texto: #1b2733;
+}
+
+/* ---------- 2. Reset y base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Rockwell, "Roboto Slab", Georgia, serif;
+  line-height: 1.2;
+  color: var(--azul-noche);
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- 3. Cabecera, logo y menú ---------- */
+.cabecera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 2rem;
+  background-color: var(--azul-noche);
+  border-bottom: 4px solid var(--ambar);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--blanco);
+  font-family: Rockwell, Georgia, serif;
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+.logo span,
+.logo h1 {
+  margin: 0;
+  color: var(--blanco);
+  font-family: inherit;
+  font-size: 1.3rem;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem 0.9rem;
+  color: var(--blanco);
+  text-decoration: none;
+  border-radius: 6px;
+  transition:
+    background-color 0.25s,
+    color 0.25s;
+}
+
+/* Estados del menú: ratón encima, pulsado y página actual */
+.menu a:hover {
+  background-color: var(--azul-medio);
+}
+
+.menu a:active {
+  background-color: var(--ambar-oscuro);
+  color: var(--azul-noche);
+}
+
+/* Página actual (clase "activo") */
+.menu a.activo {
+  background-color: var(--ambar);
+  color: var(--azul-noche);
+  font-weight: 600;
+}
+
+/* Foco visible para quien navega con teclado */
+a:focus {
+  outline: 3px solid var(--ambar);
+  outline-offset: 2px;
+}
+
+/* ---------- 4. Hero ---------- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  background-color: var(--azul-noche);
+  color: var(--blanco);
+}
+
+.hero-texto {
+  flex: 1 1 320px;
+  max-width: 560px;
+}
+
+.hero h1 {
+  margin-top: 0;
+  font-size: 2.6rem;
+  color: var(--blanco);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #cfdbe8;
+}
+
+.hero-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+/* ---------- 5. Botones y enlaces ---------- */
+.boton {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  background-color: var(--ambar);
+  color: var(--azul-noche);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  transition:
+    background-color 0.25s,
+    transform 0.25s;
+}
+
+.boton:hover {
+  background-color: var(--ambar-oscuro);
+  transform: translateY(-2px);
+}
+
+.boton:active {
+  transform: translateY(1px);
+  background-color: var(--azul-medio);
+  color: var(--blanco);
+}
+
+.boton-secundario {
+  background-color: transparent;
+  color: var(--blanco);
+  border: 2px solid var(--blanco);
+}
+
+.boton-secundario:hover {
+  background-color: var(--blanco);
+  color: var(--azul-noche);
+}
+
+.enlace {
+  color: var(--azul-medio);
+  font-weight: 600;
+  text-decoration: underline;
+  transition: color 0.25s;
+}
+
+.enlace:hover {
+  color: var(--ambar-oscuro);
+}
+.enlace:active {
+  color: var(--rojo-pico);
+}
+
+/* ---------- 6. Secciones y tarjetas ---------- */
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+/* Las tarjetas pasan a la fila siguiente si no caben */
+.rejilla {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  flex: 1 1 230px;
+  padding: 1.5rem;
+  background-color: var(--blanco);
+  border-top: 5px solid var(--ambar);
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+  transform: scale(1.03);
+}
+
+.tarjeta h3 {
+  margin-top: 0;
+}
+
+/* Franja de destacado */
+.destacado {
+  background-color: var(--ambar);
+}
+
+.destacado-interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.destacado h2 {
+  margin: 0 0 0.3rem;
+}
+
+.destacado p {
+  margin: 0;
+  max-width: 55ch;
+}
+
+/* En la franja ámbar el botón se invierte para que se vea */
+.destacado .boton {
+  background-color: var(--azul-noche);
+  color: var(--blanco);
+}
+
+.destacado .boton:hover {
+  background-color: var(--azul-medio);
+}
+
+/* ---------- 7. Pie de página ---------- */
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  background-color: var(--azul-noche);
+  color: #cfdbe8;
+}
+
+.pie p {
+  margin: 0;
+}
+
+.pie ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.pie a {
+  color: var(--ambar);
+  transition: color 0.25s;
+}
+
+.pie a:hover {
+  color: var(--blanco);
+}
+.pie a:active {
+  color: var(--rojo-pico);
+}
+
+/* ---------- 8. Botón de volver arriba ---------- */
+.subir {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--azul-noche);
+  color: var(--ambar);
+  font-size: 1.4rem;
+  text-decoration: none;
+  border-radius: 50%;
+  transition:
+    transform 0.25s,
+    background-color 0.25s;
+}
+
+.subir:hover {
+  transform: translateY(-5px);
+  background-color: var(--azul-medio);
+}
+
+.subir:active {
+  background-color: var(--ambar);
+  color: var(--azul-noche);
+}
+
+/* ---------- 9. Página de contacto y formulario ---------- */
+.contacto-pagina {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+/* El borde del formulario refleja el estado de validación general */
+.formulario {
+  flex: 2 1 380px;
+  padding: 1.5rem;
+  background-color: var(--blanco);
+  border: 4px solid var(--azul-medio);
+  border-radius: 10px;
+  transition: border-color 0.4s;
+}
+
+.formulario:has(:invalid) {
+  border-color: var(--rojo-pico);
+}
+
+.formulario:not(:has(:invalid)) {
+  border-color: var(--verde-ok);
+}
+
+fieldset {
+  margin: 0 0 1.2rem;
+  padding: 1rem;
+  border: 1px solid #c5d0db;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: 700;
+  color: var(--azul-noche);
+}
+
+label,
+.etiqueta {
+  display: block;
+  margin: 0.8rem 0 0.3rem;
+  font-weight: 600;
+}
+
+/* Campos de texto, select y textarea ocupan todo el ancho */
+.campo {
+  width: 100%;
+  padding: 0.6rem;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 2px solid #9fb0c2;
+  border-radius: 6px;
+  transition:
+    border-color 0.25s,
+    background-color 0.25s;
+}
+
+/* Colores de validación de cada campo */
+.campo:invalid {
+  border-color: var(--rojo-pico);
+  background-color: #fdecec;
+}
+
+.campo:valid {
+  border-color: var(--verde-ok);
+  background-color: #e8f6ef;
+}
+
+/* Radios y casilla: input y etiqueta en la misma línea */
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.4rem 0;
+}
+
+.opcion label {
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Mensajes de estado general (ocultos hasta que toca) */
+.mensaje {
+  display: none;
+  margin: 1rem 0;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.mensaje-error {
+  background-color: #fdecec;
+  color: #a12a2a;
+}
+
+.mensaje-ok {
+  background-color: #e8f6ef;
+  color: #1d6b47;
+}
+
+.formulario:has(:invalid) .mensaje-error {
+  display: block;
+}
+
+.formulario:not(:has(:invalid)) .mensaje-ok {
+  display: block;
+}
+
+/* El botón enviar es un input, así que se le quita el borde por defecto */
+.formulario .boton {
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Tarjeta lateral con otros datos de contacto */
+.info {
+  flex: 1 1 240px;
+}
+
+.info li {
+  margin: 0.5rem 0;
+}

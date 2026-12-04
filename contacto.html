@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Sonido | Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="inicio">
+
+    <!-- ===== INICIO DE LA CABECERA ===== -->
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="imagenes/logo.svg" alt="" width="44" height="44">
+            <span>Estudio Sonido<span>
+        </a>
+
+        <!-- Menú principal -->
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="detalle_microfono.html">Micrófono destacado</a></li>
+                <li><a href="detalle_cable.html">Cables</a></li>
+                <li><a class="activo" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CUERPO ===== -->
+    <main class="contenedor">
+        <h1>Contacto</h1>
+        <p>¿Dudas sobre un producto o un pedido? Rellena el formulario y te respondemos lo antes posible.</p>
+
+        <div class="contacto-pagina">
+
+            <!-- Formulario: la validación se hace con pattern, required y minlength -->
+            <form class="formulario" action="contacto.html" method="get">
+
+                <fieldset>
+                    <legend>Tus datos</legend>
+
+                    <label for="nombre">Nombre y apellidos</label>
+                    <input class="campo" type="text" id="nombre" name="nombre" placeholder="Ana García" required
+                        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,40}" title="Entre 3 y 40 letras y espacios">
+
+                    <label for="email">Correo electrónico</label>
+                    <input class="campo" type="email" id="email" name="email" placeholder="ana@gmail.com" required
+                        pattern="[A-Za-z0-9._]+@[A-Za-z0-9]+\.(es|com|org|net)"
+                        title="Correo con dominio .es, .com, .org o .net">
+
+                    <label for="telefono">Teléfono</label>
+                    <input class="campo" type="tel" id="telefono" name="telefono" placeholder="600123456" required
+                        pattern="[0-9]{9}" title="9 dígitos seguidos, sin espacios">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu consulta</legend>
+
+                    <label for="asunto">Asunto</label>
+                    <select class="campo" id="asunto" name="asunto" required>
+                        <option value="" disabled selected>Elige un asunto</option>
+                        <option value="producto">Duda sobre un producto</option>
+                        <option value="pedido">Estado de un pedido</option>
+                        <option value="otro">Otro</option>
+                    </select>
+
+                    <!-- Campo opcional: vacío es válido, pero si se escribe debe cumplir el patrón -->
+                    <label for="pedido">Número de pedido (opcional)</label>
+                    <input class="campo" type="text" id="pedido" name="pedido" placeholder="PED-1234"
+                        pattern="PED-[0-9]{4}" title="Formato PED- seguido de 4 cifras">
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea class="campo" id="mensaje" name="mensaje" rows="5"
+                        placeholder="Cuéntanos en qué podemos ayudarte" required minlength="20"
+                        maxlength="500"></textarea>
+
+                    <p class="etiqueta">¿Cómo prefieres que te respondamos?</p>
+                    <div class="opcion">
+                        <input type="radio" id="resp-correo" name="respuesta" value="correo" required>
+                        <label for="resp-correo">Por correo</label>
+                    </div>
+                    <div class="opcion">
+                        <input type="radio" id="resp-telefono" name="respuesta" value="telefono">
+                        <label for="resp-telefono">Por teléfono</label>
+                    </div>
+                </fieldset>
+
+                <div class="opcion">
+                    <input type="checkbox" id="acepto" name="acepto" value="si" required>
+                    <label for="acepto">Acepto que me contacten por este medio</label>
+                </div>
+
+                <!-- Mensajes de estado general: se muestran según el estado del formulario -->
+                <p class="mensaje mensaje-error">Faltan campos por completar correctamente.</p>
+                <p class="mensaje mensaje-ok">Todo correcto, ya puedes enviar tu mensaje.</p>
+
+                <input class="boton" type="submit" value="Enviar mensaje">
+            </form>
+
+            <!-- Datos de la tienda -->
+            <aside class="tarjeta info">
+                <h2>Otras formas de contacto</h2>
+                <ul>
+                    <li>Correo: info@estudiosonido.es</li>
+                    <li>Teléfono: 900 123 456</li>
+                    <li>Horario: lunes a viernes, de 9:00 a 18:00</li>
+                </ul>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <p>&copy; 2026 Estudio Sonido. Proyecto de HTML y CSS.</p>
+        <ul>
+            <li><a href="home.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Sonido" target="_blank">Sobre el sonido (Wikipedia)</a></li>
+        </ul>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <a class="subir" href="#inicio" title="Volver arriba">&uarr;</a>
+
+</body>
+
+</html>

@@ -1,12 +1,109 @@
 <!DOCTYPE html>
 <html lang="es">
+
+<!-- ===== INICIO DEL HEAD ===== -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estudio de sonido</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Estudio Sonido</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
-<body>
-    
+
+<body id="inicio">
+
+    <!-- ===== INICIO DE LA CABECERA ===== -->
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="imagenes/logo.svg" alt="" width="44" height="44">
+            <h1>Estudio Sonido</h1>
+        </a>
+
+        <!-- Menú principal -->
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="detalle_microfono.html">Micrófono destacado</a></li>
+                <li><a href="detalle_cable.html">Cables</a></li>
+                <li><a class="activo" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== INICIO DEL CONTENIDO PRINCIPAL ===== -->
+    <main>
+
+        <!-- ===== SECCIÓN Portada ===== -->
+        <section class="portada">
+            <div class="portada-texto">
+                <h1>Micrófonos, cables y accesorios para que tu sonido se oiga bien</h1>
+                <p>
+                    Encuentra el equipo que necesitas para grabar, retransmitir o tocar
+                    en directo, con su precio, su valoración y toda su información.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN DE RESUMEN ===== -->
+        <section class="titulo">
+            <h2>Qué encontrarás en la tienda</h2>
+            <div class="secciones">
+
+                <!-- Tarjeta: Catálogo -->
+                <article class="tarjeta">
+                    <h3>Catálogo</h3>
+                    <p>Más de 20 productos de audio con su precio, tipo y valoración.</p>
+                    <a class="enlace" href="catalogo.html">Explorar el catálogo</a>
+                </article>
+
+                <!-- Tarjeta: Micrófono destacado -->
+                <article class="tarjeta">
+                    <h3>Micrófono destacado</h3>
+                    <p>Ficha completa: características, precio, vídeo de prueba y enlaces oficiales.</p>
+                    <a class="enlace" href="detalle_microfono.html">Ver la ficha</a>
+                </article>
+
+                <!-- Tarjeta: Cables -->
+                <article class="tarjeta">
+                    <h3>Tipos y usos de cables</h3>
+                    <p>Qué cable necesitas para cada equipo: XLR, jack, USB, RCA…</p>
+                    <a class="enlace" href="detalle_cables.html">Ver los cables</a>
+                </article>
+
+                <!-- Tarjeta: Contacto -->
+                <article class="tarjeta">
+                    <h3>Contacto</h3>
+                    <p>¿Dudas sobre un producto o un pedido? Escríbenos y te respondemos.</p>
+                    <a class="enlace" href="contacto.html">Ir al formulario</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN DESTACADA ===== -->
+        <section class="destacado">
+            <div class="contenedor destacado-interior">
+                <div>
+                    <h2>Nuestro micrófono destacado</h2>
+                    <p>
+                        El producto estrella de la tienda, con todos sus detalles.
+                    </p>
+                </div>
+                <a class="boton" href="detalle_microfono.html">Ver el micrófono</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== INICIO DEL PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <p>&copy; 2026 Estudio Sonido. Proyecto de HTML y CSS.</p>
+        
+    </footer>
+
+    <!-- ===== BOTÓN PARA VOLVER ARRIBA ===== -->
+    <a class="subir" href="#inicio" aria-label="Volver arriba" title="Volver arriba">&uarr;</a>
+
 </body>
+
 </html>
