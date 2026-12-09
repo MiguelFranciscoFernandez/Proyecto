@@ -456,3 +456,112 @@ label,
 .info li {
   margin: 0.5rem 0;
 }
+
+/* ---------- 10. Página de detalle del micrófono ---------- */
+.detalle section {
+  margin-bottom: 2.5rem;
+}
+
+.detalle h2 {
+  padding-left: 0.7rem;
+  border-left: 5px solid var(--ambar);
+}
+
+/* Las listas del contenido sí llevan viñetas (el reset las quitó) */
+.detalle ul,
+.detalle ol {
+  padding-left: 1.5rem;
+}
+
+.detalle ul {
+  list-style: disc;
+}
+
+/* Ficha principal: imagen a un lado y texto al otro */
+.ficha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.ficha figure,
+.ficha-texto {
+  flex: 1 1 320px;
+}
+
+.ficha-texto ul {
+  margin-bottom: 1.2rem;
+}
+
+.precio {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--azul-noche);
+}
+
+/* Imágenes con pie de foto */
+figure {
+  margin: 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* La imagen de la ficha no se estira demasiado */
+.ficha img {
+  max-width: 320px;
+  margin: auto;
+}
+
+figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--azul-medio);
+}
+
+/* Tabla de características */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanco);
+}
+
+caption {
+  padding: 0.6rem 0;
+  font-weight: 700;
+  text-align: left;
+  color: var(--azul-noche);
+}
+
+th,
+td {
+  padding: 0.7rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #c5d0db;
+}
+
+thead th {
+  background-color: var(--azul-noche);
+  color: var(--blanco);
+}
+
+tbody th {
+  width: 40%;
+  background-color: #dde6ee;
+}
+
+/* Filas alternas para separar visualmente las filas contiguas */
+tbody tr:nth-child(even) td {
+  background-color: #f3f6f9;
+}
+
+tfoot td {
+  font-size: 0.9rem;
+  font-weight: 600;
+  background-color: var(--ambar);
+}

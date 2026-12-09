@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Sonido | Micrófono destacado</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="inicio">
+
+    <!-- ===== CABECERA: logo + menú principal ===== -->
+    <header class="cabecera">
+        <a class="logo" href="home.html">
+            <img src="imagenes/logo.svg" alt="" width="44" height="44">
+            <span>Estudio Sonido</span>
+        </a>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a class="activo" href="detalle_microfono.html">Micrófono destacado</a></li>
+                <li><a href="detalle_cable.html">Cables</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CUERPO ===== -->
+    <main class="contenedor detalle">
+        <h1>Micrófono dinámico Shure SM58</h1>
+
+        <!-- Ficha principal: imagen + descripción + precio -->
+        <section class="ficha">
+            <figure>
+                <! -- preguntar a pablo para el fondo -- >
+                <img src="imagenes/microfono.jpeg" alt="Micrófono dinámico Shure SM58">
+                <figcaption>Vista general del micrófono</figcaption>
+            </figure>
+
+            <div class="ficha-texto">
+                <p>
+                    Un micrófono dinámico pensado para voz en directo. Es resistente,
+                    no necesita alimentación externa y reduce el ruido que llega
+                    desde los lados y desde atrás.
+                </p>
+                <!-- PON AQUÍ EL PRECIO REAL de tu producto -->
+                <p class="precio">00,00 €</p>
+                <ul>
+                    <li>Captación cardioide: se centra en lo que tiene delante.</li>
+                    <li>Rejilla metálica con protección contra los golpes de aire al hablar.</li>
+                    <li>Conexión XLR estándar, compatible con la mayoría de equipos.</li>
+                </ul>
+                <a class="boton" href="contacto.html">Preguntar por este producto</a>
+            </div>
+        </section>
+
+        <!-- Tabla de características -->
+        <section>
+            <h2>Características técnicas</h2>
+            <table>
+                <caption>Ficha técnica del micrófono</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Característica</th>
+                        <th scope="col">Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Tipo</th>
+                        <td>Dinámico</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Patrón de captación</th>
+                        <td>Cardioide</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Respuesta de frecuencia</th>
+                        <td>50 Hz - 15 kHz</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Conector</th>
+                        <td>XLR de 3 pines</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Peso</th>
+                        <td>298 g</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Datos orientativos del fabricante. Revisa la ficha oficial para ver todos los
+                            valores.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Listas: usos y conexión -->
+        <section>
+            <h2>Para qué sirve</h2>
+            <ul>
+                <li>Voz en conciertos y actuaciones en directo.</li>
+                <li>Ensayos y salas de música.</li>
+                <li>Charlas, presentaciones y eventos.</li>
+                <li>Karaoke.</li>
+            </ul>
+
+            <h2>Cómo conectarlo</h2>
+            <ol>
+                <li>Conecta un extremo del cable XLR al micrófono.</li>
+                <li>Conecta el otro extremo a tu mesa de mezclas o interfaz de audio.</li>
+                <li>Sube poco a poco la ganancia hasta que el nivel sea el adecuado.</li>
+            </ol>
+            <p>
+                ¿No sabes qué cable necesitas?
+                <a class="enlace" href="detalle_cable.html">Mira los tipos y usos de cables</a>.
+            </p>
+        </section>
+
+        <!-- Enlaces externos -->
+        <section>
+            <h2>Enlaces oficiales</h2>
+            <ul>
+
+                <li><a class="enlace" href="https://musicalsanfrancisco.es/microfono-voz-shure-sm58-lce/" target="_blank">Web oficial de Shure</a></li>
+                <li><a class="enlace" href="https://es.wikipedia.org/wiki/Micr%C3%B3fono" target="_blank">Qué es un
+                        micrófono (Wikipedia)</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <p>&copy; 2026 Estudio Sonido. Proyecto de HTML y CSS.</p>
+        <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Sonido" target="_blank">Sobre el sonido (Wikipedia)</a></li>
+        </ul>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <a class="subir" href="#inicio" title="Volver arriba">&uarr;</a>
+
+</body>
+
+</html>
