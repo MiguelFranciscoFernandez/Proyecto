@@ -233,40 +233,6 @@ a:focus {
   margin-top: 0;
 }
 
-/* Franja de destacado */
-.destacado {
-  background-color: var(--ambar);
-}
-
-.destacado-interior {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding-top: 2.5rem;
-  padding-bottom: 2.5rem;
-}
-
-.destacado h2 {
-  margin: 0 0 0.3rem;
-}
-
-.destacado p {
-  margin: 0;
-  max-width: 55ch;
-}
-
-/* En la franja ámbar el botón se invierte para que se vea */
-.destacado .boton {
-  background-color: var(--azul-noche);
-  color: var(--blanco);
-}
-
-.destacado .boton:hover {
-  background-color: var(--azul-medio);
-}
-
 /* ---------- 7. Pie de página ---------- */
 .pie {
   display: flex;
