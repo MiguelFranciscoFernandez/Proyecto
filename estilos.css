@@ -550,8 +550,9 @@ tfoot td {
 
 .producto img {
   display: block;
-  width: 100%;
-  margin-bottom: 0.8rem;
+  height: 150px;
+  max-width: 100%;
+  margin: 0 auto 0.8rem;
   border-radius: 6px;
 }
 
