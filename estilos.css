@@ -480,6 +480,15 @@ figure img {
   border-radius: 10px;
 }
 
+.video {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  margin: 0 auto;
+  border: 0;
+}
+
 .ficha img {
   max-width: 320px;
   margin: auto;
