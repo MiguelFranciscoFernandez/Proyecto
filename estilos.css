@@ -458,11 +458,13 @@ label,
 }
 
 /* ---------- 10. Página de detalle del micrófono ---------- */
-.detalle section {
+.detalle section,
+.catalogo section {
   margin-bottom: 2.5rem;
 }
 
-.detalle h2 {
+.detalle h2,
+.catalogo h2 {
   padding-left: 0.7rem;
   border-left: 5px solid var(--ambar);
 }
@@ -524,6 +526,16 @@ figcaption {
   color: var(--azul-medio);
 }
 
+/* Vídeo centrado */
+video {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  margin: auto;
+  border: 2px solid var(--azul-medio);
+  border-radius: 6px;
+}
+
 /* Tabla de características */
 table {
   width: 100%;
@@ -551,7 +563,7 @@ thead th {
 }
 
 tbody th {
-  width: 40%;
+  width: 22%;
   background-color: #dde6ee;
 }
 
@@ -564,4 +576,64 @@ tfoot td {
   font-size: 0.9rem;
   font-weight: 600;
   background-color: var(--ambar);
+}
+
+/* ---------- 11. Catálogo ---------- */
+.nota {
+  font-size: 0.9rem;
+  color: var(--azul-medio);
+}
+
+/* Tarjeta de producto: no se estira y pasa a la fila siguiente si no cabe */
+.producto {
+  position: relative;
+  flex: 0 1 240px;
+}
+
+.producto img {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.8rem;
+  border-radius: 6px;
+}
+
+.producto h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.05rem;
+}
+
+.tipo {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--azul-medio);
+}
+
+.valoracion {
+  margin: 0.4rem 0;
+  font-weight: 700;
+  color: var(--ambar-oscuro);
+}
+
+.precio-producto {
+  margin: 0.4rem 0 0.8rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--azul-noche);
+}
+
+/* Producto destacado: fondo distinto e insignia en la esquina */
+.destacada {
+  background-color: #fff6e3;
+}
+
+.insignia {
+  position: absolute;
+  top: 1.8rem;
+  right: 1.8rem;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--blanco);
+  background-color: var(--azul-noche);
+  border-radius: 999px;
 }

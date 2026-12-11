@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudio Sonido | Mesa de mezclas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body id="inicio">
+
+    <!-- ===== CABECERA: logo + menú principal ===== -->
+    <header class="cabecera">
+        <a class="logo" href="home.html">
+            <img src="imagenes/logo.svg" alt="" width="44" height="44">
+            <span>Estudio Sonido</span>
+        </a>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="home.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="detalle_microfono.html">Micrófono destacado</a></li>
+                <li><a class="activo" href="detalle_mesa.html">Mesa de mezclas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CUERPO ===== -->
+    <main class="contenedor detalle">
+        <h1>Mesa de mezclas Behringer Xenyx 802S</h1>
+
+        <!-- Ficha principal: imagen + descripción + precio -->
+        <section class="ficha">
+            <figure>
+                <!-- PON AQUÍ TU IMAGEN PRINCIPAL: guarda la foto en la carpeta imagenes/
+                     y cambia el nombre del archivo en src -->
+                <img src="imagenes/behringer-xenyx-802s.jpg" alt="Mesa de mezclas Behringer Xenyx 802S">
+                <figcaption>Vista superior de la mesa</figcaption>
+            </figure>
+
+            <div class="ficha-texto">
+                <p>
+                    Una mesa de mezclas recibe varias fuentes de sonido, deja ajustar el
+                    volumen y el tono de cada una y las junta en una misma salida. Esta es
+                    compacta, analógica y se conecta también al ordenador por USB.
+                </p>
+                <p class="precio">69 €</p>
+                <ul>
+                    <li>2 preamplificadores de micrófono con alimentación fantasma de +48 V.</li>
+                    <li>Ecualizador de 3 bandas para dar forma al sonido de cada canal.</li>
+                    <li>Interfaz USB para grabar o emitir desde el ordenador.</li>
+                </ul>
+                <a class="boton" href="contacto.html">Preguntar por este producto</a>
+            </div>
+        </section>
+
+        <!-- Tabla de características -->
+        <section>
+            <h2>Características técnicas</h2>
+            <table>
+                <caption>Ficha técnica de la mesa</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Característica</th>
+                        <th scope="col">Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Tipo</th>
+                        <td>Mezclador analógico</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Entradas</th>
+                        <td>8</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Preamplificadores de micrófono</th>
+                        <td>2 (conector XLR)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Alimentación fantasma</th>
+                        <td>+48 V</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ecualizador</th>
+                        <td>3 bandas (graves, medios y agudos)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Interfaz USB</th>
+                        <td>Estéreo, entrada y salida, 48 kHz y 16 bits</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Salidas principales</th>
+                        <td>Jack de 6,3 mm</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Consumo</th>
+                        <td>12 W</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Datos orientativos del fabricante. Revisa la ficha oficial para ver todos los valores.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Listas: usos y conexión -->
+        <section>
+            <h2>Para qué sirve</h2>
+            <ul>
+                <li>Emitir en directo (streaming) y hacer podcast.</li>
+                <li>Grabar voz e instrumentos en el ordenador.</li>
+                <li>Mezclar varios micrófonos a la vez.</li>
+                <li>Sonorizar una sala pequeña o un ensayo.</li>
+            </ul>
+
+            <h2>Cómo conectarla</h2>
+            <ol>
+                <li>Conecta tu micrófono con un cable XLR a uno de los canales de micrófono.</li>
+                <li>Si el micrófono es de condensador, activa la alimentación fantasma de +48 V.</li>
+                <li>Conecta las salidas principales a tus altavoces con cables jack.</li>
+                <li>Sube poco a poco el volumen general y ajusta cada canal.</li>
+            </ol>
+            <p>
+                ¿Necesitas los cables o el micrófono?
+                <a class="enlace" href="catalogo.html">Míralos en el catálogo</a>.
+            </p>
+        </section>
+
+        <!-- Vídeo -->
+        <section>
+            <h2>Míralo en acción</h2>
+            <!-- PON AQUÍ TU VÍDEO: crea una carpeta videos/ junto a las demás, guarda el .mp4
+                 dentro y cambia el nombre en src. El poster es la imagen de portada (opcional) -->
+            <video controls poster="imagenes/mesa-portada.jpg">
+                <source src="videos/mesa.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este vídeo.
+            </video>
+        </section>
+
+        <!-- Enlaces externos -->
+        <section>
+            <h2>Enlaces oficiales</h2>
+            <ul>
+                <li><a class="enlace" href="https://www.behringer.com/es/products/0601-AHU" target="_blank">Ficha oficial de Behringer</a></li>
+                <li><a class="enlace" href="https://djmania.es/p/behringer-xenyx-802s" target="_blank">Ver esta mesa en DJMania</a></li>
+                <li><a class="enlace" href="https://es.wikipedia.org/wiki/Mesa_de_mezclas" target="_blank">Qué es una mesa de mezclas (Wikipedia)</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <p>&copy; 2026 Estudio Sonido. Proyecto de HTML y CSS.</p>
+        <ul>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="https://es.wikipedia.org/wiki/Sonido" target="_blank">Sobre el sonido (Wikipedia)</a></li>
+        </ul>
+    </footer>
+
+    <!-- Botón de volver arriba -->
+    <a class="subir" href="#inicio" title="Volver arriba">&uarr;</a>
+
+</body>
+
+</html>
