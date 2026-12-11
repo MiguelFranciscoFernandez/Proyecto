@@ -587,10 +587,7 @@ tfoot td {
   color: var(--azul-noche);
 }
 
-/* Producto destacado: fondo distinto e insignia en la esquina */
-.destacada {
-  background-color: #fff6e3;
-}
+
 
 .insignia {
   position: absolute;
