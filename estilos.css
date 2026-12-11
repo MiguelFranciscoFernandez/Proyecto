@@ -458,6 +458,7 @@ label,
   flex: 1 1 320px;
 }
 
+
 .ficha-texto ul {
   margin-bottom: 1.2rem;
 }
@@ -479,10 +480,11 @@ figure img {
   border-radius: 10px;
 }
 
-/* La imagen de la ficha no se estira demasiado */
 .ficha img {
   max-width: 320px;
   margin: auto;
+  border-radius: 0%;
+  
 }
 
 figcaption {
@@ -492,15 +494,6 @@ figcaption {
   color: var(--azul-medio);
 }
 
-/* Vídeo centrado */
-video {
-  display: block;
-  width: 100%;
-  max-width: 720px;
-  margin: auto;
-  border: 2px solid var(--azul-medio);
-  border-radius: 6px;
-}
 
 /* Tabla de características */
 table {
@@ -533,7 +526,6 @@ tbody th {
   background-color: #dde6ee;
 }
 
-/* Filas alternas para separar visualmente las filas contiguas */
 tbody tr:nth-child(even) td {
   background-color: #f3f6f9;
 }
