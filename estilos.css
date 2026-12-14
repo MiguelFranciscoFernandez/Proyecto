@@ -5,8 +5,8 @@
 
 /* ---------- 1. Variables: paleta de colores ---------- */
 :root {
-  --azul-noche: #10243a;
-  --azul-medio: #1d4268;
+  --azul-noche: #df10b6; /* cambio */
+  --azul-medio: #35c10b;
   --ambar: #e8a33d;
   --ambar-oscuro: #c9851a;
   --rojo-pico: #d64545;
